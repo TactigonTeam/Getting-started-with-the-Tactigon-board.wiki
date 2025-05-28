@@ -49,19 +49,19 @@ This library, provides few classes usefull when data from integrated IMU is need
 
 In this sketch, we declared:
 
-  T_ACC
+     T_ACC
 
-  accMeter;
+     accMeter;
 
-  T_AccData
+     T_AccData
 
-  accData;
+     accData;
 
 By having a T_ACC object we can ask him for the 3 axis data:
 
 The method:
 
-  accMeter.getAxis();
+     accMeter.getAxis();
 
 returns a T_AccData object containing the last three measured accelerations in each axis.
 
@@ -82,11 +82,11 @@ Since we don’t care about orientation but only direction, we use abs() functio
 
 ## X Axis (same applies to Y and Z):
 
-   if(abs(accData.x) > 5)
+     if(abs(accData.x) > 5)
 
        rLed.on(); 
 
-   else 
+     else 
 
        rLed.off(); 
 
