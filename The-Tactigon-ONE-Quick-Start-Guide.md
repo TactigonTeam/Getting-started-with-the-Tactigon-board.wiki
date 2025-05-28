@@ -88,5 +88,3 @@ Finally, click again on Tools -> Upload Method and select USBSerial as shown in 
 # Well Done! The Tactigon Quick Start has ended!
 
 You can now upload sketches on The Tactigon!
-
-Follow this link to enter Tactigon’s Library documentation. [Libraries Documentation](https://thetactigon.com/arduino/doxygen/index.html)
