@@ -65,6 +65,27 @@ Now open the path we annotated in Figure 11 and run:
 32bit OS: dpinst_x86.exe
 
 64bit OS: dpinst_amd64
+
 ![immagine](https://github.com/user-attachments/assets/0e7b1462-2599-4380-bdae-9756c33cae8f)
 
+When the installation wizard has completed install, connect The Tactigon to the PC with micro USB cable, open Device Manager and check if Under COM and LPT Ports the device STMicroelectonics Virtual COM Port is present. Take note of the COMxx number showed as we need this later.
 
+![immagine](https://github.com/user-attachments/assets/0cbc46c4-c67a-4fb9-8407-39fcb59ecc46)
+
+# Step III: Setting Up COM in Arduino IDE
+
+Now we’re almost ready to go: Drivers and Libraries are installed, we need to choose the right Upload Method and Port in Arduino IDE.
+
+Furthermore, click on Tools -> Port and select the same port we took note on Figure 16.
+
+![immagine](https://github.com/user-attachments/assets/164e7434-fe51-4588-af6f-118661599ff8)
+
+Finally, click again on Tools -> Upload Method and select USBSerial as shown in Figure 17.
+
+![immagine](https://github.com/user-attachments/assets/6dae2f6c-4680-42a7-ab23-4765ba344bae)
+
+# Well Done! The Tactigon Quick Start has ended!
+
+You can now upload sketches on The Tactigon!
+
+Follow this link to enter Tactigon’s Library documentation. [Libraries Documentation](https://thetactigon.com/arduino/doxygen/index.html)
