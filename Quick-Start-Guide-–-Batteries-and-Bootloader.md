@@ -29,3 +29,9 @@ If something goes wrong, and you can’t program it anymore, you can force the b
 The blue LED will blink to confirm the bootloader mode is up.
 
 Now you can upload your sketch with the usual procedure with Arduino IDE, since The Tactigon Bootloader is running.
+
+![immagine](https://github.com/user-attachments/assets/c52d28da-2e51-4dcc-a653-0b1f32b0f6f4)
+
+# Well Done!
+
+You can now upload sketches on The Tactigon!
