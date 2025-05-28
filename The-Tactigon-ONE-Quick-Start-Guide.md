@@ -8,6 +8,7 @@ First of all, open your Arduino IDE and click File -> Preferences as shown in Fi
 ![immagine](https://github.com/user-attachments/assets/486df41d-6352-4bb6-bba2-56f8bd3a524a)
 
 In the “Additional Boards Manager URLs:” insert the following link http://www.nextind.eu/arduino/package_next_index.json 
+
 as shown in Figure 2: 
 
 ![immagine](https://github.com/user-attachments/assets/697c9f47-2531-4569-b0be-137c05e7c3c0)
