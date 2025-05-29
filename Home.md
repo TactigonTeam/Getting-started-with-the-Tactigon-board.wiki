@@ -22,3 +22,4 @@
 
 [Gesture Controlled Lights](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Gesture-Controlled-Lights)
 
+[Android GPS and IMU logger with Tactigon](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Android-GPS-and-IMU-logger-with-Tactigon)
