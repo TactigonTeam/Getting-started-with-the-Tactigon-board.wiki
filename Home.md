@@ -39,3 +39,5 @@
 [Arduino Faire Strength Test](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Arduino-Faire-Strength-Test)
 
 [How to Connect 3D Printer to AR Glasses for Bed Level aid](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/How-to-Connect-3D-Printer-to-AR-Glasses-for-Bed-Level-aid)
+
+[Arduino Robot Arm Follow Your Movements with Tactigon](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Arduino-Robot-Arm-Follow-Your-Movements-with-Tactigon)
