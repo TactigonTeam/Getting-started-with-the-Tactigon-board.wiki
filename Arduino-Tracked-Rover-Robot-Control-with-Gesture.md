@@ -24,7 +24,7 @@ In this case you can use TACTIGON SKIN gesture controller. You can find Arduino 
 
 — GPS (optional)
 
-– Rover Base robot by Lynxmotion
+— Rover Base robot by Lynxmotion
 
 # _The Tactigon ONE_
 
