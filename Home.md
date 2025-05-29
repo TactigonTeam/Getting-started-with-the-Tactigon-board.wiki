@@ -35,3 +35,5 @@
 [Arduino Tracked Rover Robot Control with Gesture](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Arduino-Tracked-Rover-Robot-Control-with-Gesture)
 
 [Gesture Controlled Home Automation with Raspberry Pi](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Gesture-Controlled-Home-Automation-with-Raspberry-Pi)
+
+[Arduino Faire Strength Test](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Arduino-Faire-Strength-Test)
