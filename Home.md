@@ -28,3 +28,4 @@
 
 [Humanoid Robot Controlled with Gesture](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Humanoid-Robot-Controlled-with-Gesture)
 
+[Robotic Arm Controlled with T‐Skin!](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Robotic-Arm-Controlled-with-T%E2%80%90Skin!)
