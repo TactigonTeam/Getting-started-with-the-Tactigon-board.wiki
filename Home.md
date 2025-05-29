@@ -31,3 +31,5 @@
 [Robotic Arm Controlled with T‐Skin!](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Robotic-Arm-Controlled-with-T%E2%80%90Skin!)
 
 [Arduino Powered Humanoid Robot: Arms Control!](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Arduino-Powered-Humanoid-Robot:-Arms-Control!)
+
+[Arduino Tracked Rover Robot Control with Gesture](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Arduino-Tracked-Rover-Robot-Control-with-Gesture)
