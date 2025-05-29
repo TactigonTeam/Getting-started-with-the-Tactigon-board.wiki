@@ -37,3 +37,5 @@
 [Gesture Controlled Home Automation with Raspberry Pi](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Gesture-Controlled-Home-Automation-with-Raspberry-Pi)
 
 [Arduino Faire Strength Test](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Arduino-Faire-Strength-Test)
+
+[How to Connect 3D Printer to AR Glasses for Bed Level aid](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/How-to-Connect-3D-Printer-to-AR-Glasses-for-Bed-Level-aid)
