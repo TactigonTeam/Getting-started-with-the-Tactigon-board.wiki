@@ -20,3 +20,5 @@
 
 [The Tactigon ONE and GPS](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/The-Tactigon-ONE-and-GPS)
 
+[Gesture Controlled Lights](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Gesture-Controlled-Lights)
+
