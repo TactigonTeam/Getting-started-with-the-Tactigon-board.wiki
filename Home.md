@@ -9,3 +9,5 @@
 [Steps towards Gesture Controller – Part II](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Steps-towards-Gesture-Controller-%E2%80%93-Part-II)
 
 [Steps towards Gesture Controller with blepdroid – Part III](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Steps-towards-Gesture-Controller-with-blepdroid-%E2%80%93-Part-III)
+
+[Controlling a robot with The Tactigon sensors over BLE](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Controlling-a-robot-with-The-Tactigon-sensors-over-BLE)
