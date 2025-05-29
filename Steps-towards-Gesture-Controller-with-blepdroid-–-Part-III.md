@@ -73,6 +73,7 @@ Once obtained the right data to plot, a shift in the plot arrays is executed, fr
 # Final Considerations
 
 This Processing sketch is just a simple way to get data and print on an Android screen. By using more advanced algorithms and Processing functions, it’s possible to integrate a gesture controller with blepdroid!
+
 Stay tuned for more Tactigon’s code!
 
 
