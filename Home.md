@@ -23,3 +23,6 @@
 [Gesture Controlled Lights](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Gesture-Controlled-Lights)
 
 [Android GPS and IMU logger with Tactigon](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Android-GPS-and-IMU-logger-with-Tactigon)
+
+[Raspberry Pi Media Player Controlled with Gesture](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Raspberry-Pi-Media-Player-Controlled-with-Gesture)
+
