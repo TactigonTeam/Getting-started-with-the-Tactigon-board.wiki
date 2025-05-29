@@ -56,6 +56,25 @@ This is the static String declaration:
        “7ac71000-503d-4920-b000-acc000000001”;
 
 
+# Connection To Device
+
+The onDeviceDiscovered() function verify if the BLE device discovered is The Tactigon board or another one.
+
+To listen to the characteristic, we have to call for onServiceDiscovered(). This function scans for available Characteristic and, if available, set the listener to the one with TACTIGON_QUAT_UUID uuid.
+
+# Get The Data Stream
+
+The onCharacteristicChanged() function will pull data out of the Characteristic byte[] data, reordering byte values to be able to plot them.
+
+# Plot
+
+Once obtained the right data to plot, a shift in the plot arrays is executed, freeign a position for the last gathered value. This arrays are now ready to be plotted on the chards by the draw() function.
+
+# Final Considerations
+
+This Processing sketch is just a simple way to get data and print on an Android screen. By using more advanced algorithms and Processing functions, it’s possible to integrate a gesture controller with blepdroid!
+Stay tuned for more Tactigon’s code!
+
 
 
 
