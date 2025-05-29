@@ -18,3 +18,5 @@
 
 [How To Control Motors with The Tactigon ONE – Part III](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/How-To-Control-Motors-with-The-Tactigon-ONE-%E2%80%93-Part-III)
 
+[The Tactigon ONE and GPS](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/The-Tactigon-ONE-and-GPS)
+
