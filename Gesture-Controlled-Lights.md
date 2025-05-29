@@ -153,7 +153,78 @@ After class definition MyDelegate (DefaultDelegate), we have to implement funtio
 
      val = struct.unpack(‘H’, val)[0]
 we are recomposing the message received from The Tactigon in order to compare it with the values declared in the protocol and then perfume the requested action.
+
 Now that the callback is ready, let’s analyze how to use it and how to subscribe to the feature. For this purpose we need to know the MAC Address of The Tactigon, as well as UUID of the service and the featureBluetooth Low Energy to read. To set notify on the feature, we have to write in a characteristic, 0x2902, within the same service as the feature to be subscribed.
+
+## The instruction for this are:
+
+#SET NOTIFICATION
+
+notifyTactigon = tactigonService. getDescriptors(forUUID=0x2902) [0]
+
+notifyTactigon.write(struct. pack(‘<bb’, 0x01, 0x00))
+
+Once subscription has started, we can wait for messages sent by The Tactigon:
+
+#WAIT FOR NOTIFICATIONS
+
+try:
+
+while True: if
+
+p.waitForNotifications(1.0):
+
+continue
+
+except:
+
+print(“Terminated”)
+
+So, we have explained the software part of the project concerning the Raspberry Pi board.
+
+# The Tactigon Sketch
+
+Let’s move now on to the “Arduino” side : the firmware, or the sketch loaded in the Tactigon board analyzes the position of the board and then sends the message via Bluetooth Low Energy.
+
+The Tactigon evaluates its position at a frequency of 50Hz and every time the microcontroller finds a programmed position, it sends the data via Bluetooth Low Energy and prevents, for about 0,5 seconds, sending of other messages to leave time to Raspberry Pi 3 to evaluate the message and activate board’s relays. In addition to this momentary block, The Tactigon will not send more messages related to the last detected position until a different one is detected.
+
+## Here as it follows you can find the code.
+
+if (!lastSupX && accData.x > threshold) {
+
+lastSupX = true; lastInfX = false; lastInfY = false; lastSupY = false; buffData[0] = 0x00; buffData[1] = 0xBB; flash();
+
+bleChar.
+
+update(buffData);
+
+justSent = true;
+
+}
+
+This code, repeated for the two x and y axes, allows to detect the exact position of the board. The Boolean variable lastSupX is used,indeed, to avoid that the same configuration is repeatedly sent and so too lightsn the load on to the Raspberry Pi 3; this detail, although not very relevant in this application, becomes important when The Tactigon has to deal with applications that are much more demanding from calculation point of view.
+
+## Once this control is passed, this condition is evalued:
+
+ accData.x > threshold
+
+here threshold parameter is an acceleration one, expressed in m/s², which allows to establish The Tactigon sensitivity to the “gesture” that we are going to perfom; in other words, threshold allows to detect the gesture movement over a certain speed and to ignore the slow movements of the hands, leaving us free to move them without giving wrong commands.
+accData.x is instead the acceleration component action recorded by The Tactigon on the X axis.
+
+Well, we have also explained the software part of the project.
+
+# Conclusions
+
+The Lights _Control Through Gesture_ project we have proposed is just an example of the application, which can be adapted to other cases beyond lights control. Among other applications we can include media player control, machine drive control, drives and
+appliances, but also much else that requires or accepts the on/off command.
+
+The possibility to define, in The Tactigon, acceleration threshold above which to consider hand movements, allows you to customize project adapting it to the physical needs of the person, both the situation and the environment in which they perform the gesture.
+
+**Remember to download the source code for “Lights control through gesture” project and [subscribe to our YouTube channel!](https://www.youtube.com/channel/UCMm7ZnfVJs8oVF_dsDpyTVw)**
+
+
+
+
 
 
 
