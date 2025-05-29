@@ -41,7 +41,12 @@ Now, we have to compute this values for our motor control board, as seen in prev
 Buffer is filled with computed data, and sent 10 times at second (every 5 loop, and the seen code is executed at 50 Hz).
 
 ![immagine](https://github.com/user-attachments/assets/d5de15e8-17b5-40fb-aa7c-1704eae082cf)
+
 ![immagine](https://github.com/user-attachments/assets/14f48cb4-f3a0-4c51-a85c-f8ff591d4e0e)
+
+# Conclusion
+
+We can use The Tactigon as a controller, in this case for a rover, but other models can be controlled.  **Remember to download the source code below and [subscribe to our YouTube channel!](https://www.youtube.com/channel/UCMm7ZnfVJs8oVF_dsDpyTVw)**
 
 
 
