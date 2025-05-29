@@ -1,6 +1,4 @@
-# Overview
-
-A new application of The Tactigon, this time combined with Raspberry Pi to achieve a futuristic lighting control.
+**A new application of The Tactigon, this time combined with Raspberry Pi to achieve a futuristic lighting control.**
 
 https://youtu.be/kaBL1wQ4nY0 
 
