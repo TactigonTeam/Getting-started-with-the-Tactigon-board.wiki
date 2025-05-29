@@ -26,3 +26,5 @@
 
 [Raspberry Pi Media Player Controlled with Gesture](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Raspberry-Pi-Media-Player-Controlled-with-Gesture)
 
+[Humanoid Robot Controlled with Gesture](https://github.com/TactigonTeam/Getting-started-with-the-Tactigon-board/wiki/Humanoid-Robot-Controlled-with-Gesture)
+
